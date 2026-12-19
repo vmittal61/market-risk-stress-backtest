@@ -1,0 +1,10 @@
+ticker,label,notional_cr,adv_20d_cr,spread_bps,spread_cost_cr,days_to_liquidate
+RELIANCE.NS,Reliance Industries,18.0,2107.53,4.0,0.0036,1
+HDFCBANK.NS,HDFC Bank,20.0,2950.3,3.0,0.003,1
+ICICIBANK.NS,ICICI Bank,14.0,2214.42,3.5,0.0024,1
+TCS.NS,TCS,13.0,1031.49,3.5,0.0023,1
+INFY.NS,Infosys,10.0,1373.08,4.0,0.002,1
+ITC.NS,ITC,9.0,514.67,4.5,0.002,1
+LT.NS,Larsen & Toubro,8.0,763.73,5.0,0.002,1
+SUNPHARMA.NS,Sun Pharma,8.0,609.24,5.5,0.0022,1
+INR=X,USD/INR Hedge (Long USD),15.0,,2.0,0.0015,1
