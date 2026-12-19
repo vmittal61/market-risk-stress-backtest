@@ -1,0 +1,10 @@
+ticker,label,sector,notional_cr,ann_vol_pct,standalone_var_99_cr,marginal_var_99,component_var_99_cr,var_contribution_pct
+HDFCBANK.NS,HDFC Bank,Banking,20.0,24.08,0.7059,0.0263,0.5262,23.19
+RELIANCE.NS,Reliance Industries,Energy & Telecom,18.0,24.65,0.6501,0.0216,0.3886,17.13
+TCS.NS,TCS,IT Services,13.0,31.66,0.6031,0.0289,0.3757,16.56
+INFY.NS,Infosys,IT Services,10.0,32.88,0.4819,0.0285,0.2854,12.58
+ICICIBANK.NS,ICICI Bank,Banking,14.0,22.61,0.464,0.0198,0.2777,12.24
+LT.NS,Larsen & Toubro,Industrials,8.0,26.0,0.3049,0.0242,0.1938,8.54
+ITC.NS,ITC,FMCG,9.0,23.67,0.3122,0.0163,0.147,6.48
+SUNPHARMA.NS,Sun Pharma,Pharma,8.0,21.44,0.2513,0.0123,0.0984,4.34
+INR=X,USD/INR Hedge (Long USD),FX,15.0,7.6,0.167,-0.0016,-0.0238,-1.05
