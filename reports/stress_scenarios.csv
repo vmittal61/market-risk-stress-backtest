@@ -1,0 +1,8 @@
+scenario,type,window_end,pnl_impact_cr,impact_pct_of_gross
+Broad Equity Selloff (-10% Nifty / Beta Shock),Hypothetical,Shock,-9.05,-7.87
+Worst Historical 10-Day,Historical Replay,2026-03-13,-7.16,-6.22
+Worst Historical 5-Day,Historical Replay,2025-04-07,-6.8,-5.91
+RBI Rate Hike +200 bps (Banking & Industrials Hit),Hypothetical,Shock,-5.61,-4.87
+Worst Historical 1-Day,Historical Replay,2024-06-04,-4.96,-4.31
+"Global Tech Reset (-12% IT, Moderate Contagion)",Hypothetical,Shock,-4.72,-4.1
+"INR Crash (+8% USD/INR, Global Risk-Off)",Hypothetical,Shock,-1.35,-1.17
