@@ -1,0 +1,59 @@
+{
+  "as_of_date": "2026-12-18",
+  "history_start": "2022-12-19",
+  "trading_days": 988,
+  "oos_backtest_days": 737,
+  "rolling_window_days": 250,
+  "mc_sims": 20000,
+  "gross_notional_cr": 115.0,
+  "hist_var_99_1d_cr": 2.0351,
+  "hist_cvar_99_1d_cr": 2.4699,
+  "param_var_99_1d_cr": 2.269,
+  "param_cvar_99_1d_cr": 2.5995,
+  "mc_var_99_1d_cr": 2.2875,
+  "mc_cvar_99_1d_cr": 2.6322,
+  "lvar_99_cr": 2.29,
+  "var_limit_status": "Green",
+  "cvar_limit_status": "Green",
+  "lvar_limit_status": "Green",
+  "last_250d_hist_breaches": 4,
+  "last_250d_param_breaches": 5,
+  "basel_zone_hist_250d": "Green",
+  "basel_zone_param_250d": "Amber",
+  "kupiec_hist_full": {
+    "n_obs": 737,
+    "breaches": 11,
+    "expected_breaches": 7.37,
+    "breach_rate_pct": 1.493,
+    "lr_pof": 1.5686,
+    "p_value": 0.2104,
+    "reject_5pct": false
+  },
+  "kupiec_param_full": {
+    "n_obs": 737,
+    "breaches": 12,
+    "expected_breaches": 7.37,
+    "breach_rate_pct": 1.628,
+    "lr_pof": 2.4692,
+    "p_value": 0.1161,
+    "reject_5pct": false
+  },
+  "christoffersen_hist": {
+    "n00": 714,
+    "n01": 11,
+    "n10": 11,
+    "n11": 0,
+    "lr_ind": 0.3338,
+    "p_value": 0.5634,
+    "reject_5pct": false
+  },
+  "christoffersen_param": {
+    "n00": 712,
+    "n01": 12,
+    "n10": 12,
+    "n11": 0,
+    "lr_ind": 0.3978,
+    "p_value": 0.5282,
+    "reject_5pct": false
+  }
+}
